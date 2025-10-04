@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoundWave - Next-Gen Audio System Concept Graph</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background">
+        <div class="stars"></div>
+        <div class="grid-overlay"></div>
+    </div>
+    
+    <header class="header">
+        <h1 class="title">SoundWave</h1>
+        <p class="subtitle">Next-Generation Audio System Concept Graph</p>
+    </header>
+    
+    <div class="graph-container">
+        <svg class="connections-svg" viewBox="0 0 1200 800">
+            <defs>
+                <linearGradient id="connectionGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#00ffff;stop-opacity:0.3" />
+                    <stop offset="50%" style="stop-color:#ff00ff;stop-opacity:0.6" />
+                    <stop offset="100%" style="stop-color:#00ffff;stop-opacity:0.3" />
+                </linearGradient>
+                <filter id="glow">
+                    <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                    <feMerge> 
+                        <feMergeNode in="coloredBlur"/>
+                        <feMergeNode in="SourceGraphic"/>
+                    </feMerge>
+                </filter>
+            </defs>
+        </svg>
+        
+        <div class="nodes-container">
+            <!-- High-Fidelity Audio Node -->
+            <div class="node audio-node" data-node="audio" style="top: 20%; left: 20%;">
+                <div class="node-content">
+                    <div class="node-icon">🎵</div>
+                    <h3>High-Fidelity Audio</h3>
+                    <p>Premium sound quality with lossless compression</p>
+                </div>
+                <div class="audio-waves">
+                    <div class="wave wave-1"></div>
+                    <div class="wave wave-2"></div>
+                    <div class="wave wave-3"></div>
+                </div>
+            </div>
+            
+            <!-- Wireless Connectivity Node -->
+            <div class="node connectivity-node" data-node="connectivity" style="top: 15%; left: 60%;">
+                <div class="node-content">
+                    <div class="node-icon">📡</div>
+                    <h3>Wireless Connectivity</h3>
+                    <p>Ultra-low latency wireless protocols</p>
+                </div>
+            </div>
+            
+            <!-- Smart Features Node -->
+            <div class="node smart-node" data-node="smart" style="top: 50%; left: 10%;">
+                <div class="node-content">
+                    <div class="node-icon">🧠</div>
+                    <h3>Smart Features</h3>
+                    <p>AI-powered audio optimization</p>
+                </div>
+            </div>
+            
+            <!-- Immersive Experience Node -->
+            <div class="node immersive-node" data-node="immersive" style="top: 45%; left: 70%;">
+                <div class="node-content">
+                    <div class="node-icon">🌊</div>
+                    <h3>Immersive Experience</h3>
+                    <p>3D spatial audio and haptic feedback</p>
+                </div>
+                <div class="audio-waves">
+                    <div class="wave wave-1"></div>
+                    <div class="wave wave-2"></div>
+                    <div class="wave wave-3"></div>
+                </div>
+            </div>
+            
+            <!-- Energy Efficiency Node -->
+            <div class="node energy-node" data-node="energy" style="top: 75%; left: 40%;">
+                <div class="node-content">
+                    <div class="node-icon">⚡</div>
+                    <h3>Energy Efficiency</h3>
+                    <p>Sustainable power management</p>
+                </div>
+            </div>
+            
+            <!-- Market Innovation Node -->
+            <div class="node innovation-node" data-node="innovation" style="top: 80%; left: 75%;">
+                <div class="node-content">
+                    <div class="node-icon">🚀</div>
+                    <h3>Market Innovation</h3>
+                    <p>Disruptive technology integration</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="typing-cursor"></div>
+    </div>
+    
+    <div class="controls">
+        <button class="control-btn" id="restartAnimation">Restart Animation</button>
+        <button class="control-btn" id="toggleConnections">Toggle Connections</button>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
